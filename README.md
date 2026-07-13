@@ -1,4 +1,11 @@
-# Luna
+
+<p align="center">
+ <img
+  src="https://cdn.jsdelivr.net/gh/blcklab/luna@master/docs/logo.png"
+  alt="Yuirinx logo"
+  width="110"
+/>
+</p>
 
 > **A JavaScript/TypeScript library for lunar calculations**
 
