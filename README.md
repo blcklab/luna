@@ -1,8 +1,15 @@
-# Luna
+
+<p align="center">
+ <img
+  src="https://cdn.jsdelivr.net/gh/blcklab/luna@master/docs/logo.png"
+  alt="Luna logo"
+  width="110"
+/>
+</p>
 
 > **A JavaScript/TypeScript library for lunar calculations**
 
-> v0.1.12 — Comprehensive lunar position, phase, timing, alignment, and tide calculations.
+> v0.1.4 — Comprehensive lunar position, phase, and timing calculations.
 
 `@blcklab/luna` provides moon position, direction vectors, phase, illumination, rise/set times, and tide estimates based on observer coordinates and time.
 
@@ -38,7 +45,7 @@ Calculate altitude and azimuth relative to an observer's latitude and longitude.
 ```ts
 import { luna } from "@blcklab/luna"
 
-const moon = luna(14.5995, 120.9842) // Manila, Philippines
+const moon = luna(14.5995, 120.9842) // Imus, Philippines
 
 const position = moon.position()
 console.log(position)
@@ -201,17 +208,6 @@ moon.position(date?)    // Just position info
 
 ---
 
-## Interactive Playground
-
-Explore 25 editable Scriptoria examples covering phases, illumination, moonrise and moonset, sky position, 3D vectors, polar conditions, distance, tide estimates, and simulation workflows.
-
-- [Playground guide](docs/playground.md)
-- [Documentation index](docs/index.md)
-
-The Playground uses Scriptoria's Worker-isolated `module` adapter and pins `@blcklab/luna@0.1.12` for reproducible results.
-
----
-
 ## Installation
 
 ```bash
@@ -232,7 +228,7 @@ npm install @blcklab/luna
 
 ## Roadmap
 
-### v0.1.12 (Current)
+### v0.1.4 (Current)
 
 * ✓ Moon position (altitude, azimuth, distance)
 * ✓ Direction vectors
