@@ -1,0 +1,34 @@
+{
+  "description": "Inspect the normalized X-east, Y-up, Z-north vector for Three.js, Babylon.js, WebGL, and custom renderers.",
+  "mode": "hybrid",
+  "editable": true,
+  "output": {
+    "mode": "cards",
+    "fields": [
+      {
+        "id": "x",
+        "label": "X \u00b7 East"
+      },
+      {
+        "id": "y",
+        "label": "Y \u00b7 Up"
+      },
+      {
+        "id": "z",
+        "label": "Z \u00b7 North"
+      },
+      {
+        "id": "length",
+        "label": "Vector length"
+      },
+      {
+        "id": "convention",
+        "label": "Convention"
+      },
+      {
+        "id": "placement",
+        "label": "Position at radius 1000"
+      }
+    ]
+  }
+}

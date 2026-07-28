@@ -1,0 +1,34 @@
+{
+  "description": "Compare the moon altitude, azimuth, visibility, and phase at the same instant across major world locations.",
+  "mode": "hybrid",
+  "editable": true,
+  "output": {
+    "mode": "table",
+    "fields": [
+      {
+        "id": "location",
+        "label": "Location"
+      },
+      {
+        "id": "altitude",
+        "label": "Altitude"
+      },
+      {
+        "id": "azimuth",
+        "label": "Azimuth"
+      },
+      {
+        "id": "visible",
+        "label": "Visible"
+      },
+      {
+        "id": "phase",
+        "label": "Phase"
+      },
+      {
+        "id": "distance",
+        "label": "Distance"
+      }
+    ]
+  }
+}

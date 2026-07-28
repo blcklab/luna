@@ -1,0 +1,34 @@
+{
+  "description": "Search near the selected date for the closest new moon, quarters, and full moon using the public phase-angle API.",
+  "mode": "hybrid",
+  "editable": true,
+  "output": {
+    "mode": "table",
+    "fields": [
+      {
+        "id": "event",
+        "label": "Marker"
+      },
+      {
+        "id": "local-date",
+        "label": "Date"
+      },
+      {
+        "id": "local-time",
+        "label": "Time"
+      },
+      {
+        "id": "utc",
+        "label": "UTC instant"
+      },
+      {
+        "id": "phase-angle",
+        "label": "Computed angle"
+      },
+      {
+        "id": "error",
+        "label": "Angular error"
+      }
+    ]
+  }
+}

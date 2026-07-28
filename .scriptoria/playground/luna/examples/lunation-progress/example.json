@@ -1,0 +1,9 @@
+{
+  "description": "Inspect the moon age and normalized progress through the 29.530588853-day synodic cycle.",
+  "mode": "hybrid",
+  "editable": true,
+  "output": {
+    "mode": "html",
+    "field": "html"
+  }
+}

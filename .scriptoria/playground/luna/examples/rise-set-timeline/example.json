@@ -1,0 +1,9 @@
+{
+  "description": "Visualize moonrise, moonset, and the selected instant on one UTC day, including always-up and never-up conditions.",
+  "mode": "hybrid",
+  "editable": true,
+  "output": {
+    "mode": "html",
+    "field": "html"
+  }
+}

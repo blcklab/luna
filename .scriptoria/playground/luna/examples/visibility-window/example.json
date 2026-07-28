@@ -1,0 +1,9 @@
+{
+  "description": "Compare the rise/set result with hourly altitude samples to understand when the moon is observable.",
+  "mode": "hybrid",
+  "editable": true,
+  "output": {
+    "mode": "html",
+    "field": "html"
+  }
+}

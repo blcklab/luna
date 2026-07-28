@@ -1,0 +1,16 @@
+{
+  "controls": [
+    {
+      "id": "date",
+      "label": "UTC date",
+      "type": "date",
+      "default": "2026-07-28"
+    },
+    {
+      "id": "timezone",
+      "label": "Display timezone",
+      "type": "timezone",
+      "default": "browser"
+    }
+  ]
+}

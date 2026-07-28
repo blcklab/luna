@@ -1,0 +1,9 @@
+{
+  "description": "Visualize altitude, azimuth, compass direction, horizon visibility, and apparent size for one observer.",
+  "mode": "hybrid",
+  "editable": true,
+  "output": {
+    "mode": "html",
+    "field": "html"
+  }
+}

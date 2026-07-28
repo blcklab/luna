@@ -1,0 +1,34 @@
+{
+  "description": "Use luna(lat, lng) for repeated calculations bound to one observer location and compare its helper methods.",
+  "mode": "hybrid",
+  "editable": true,
+  "output": {
+    "mode": "cards",
+    "fields": [
+      {
+        "id": "location",
+        "label": "Bound location"
+      },
+      {
+        "id": "phase",
+        "label": "Phase"
+      },
+      {
+        "id": "altitude",
+        "label": "Altitude"
+      },
+      {
+        "id": "azimuth",
+        "label": "Azimuth"
+      },
+      {
+        "id": "visible",
+        "label": "Visible"
+      },
+      {
+        "id": "consistent",
+        "label": "API consistency"
+      }
+    ]
+  }
+}

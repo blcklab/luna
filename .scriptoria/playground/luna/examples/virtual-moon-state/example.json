@@ -1,0 +1,9 @@
+{
+  "description": "Turn Luna output into renderer-ready position, opacity, scale, visibility, and orientation values.",
+  "mode": "hybrid",
+  "editable": true,
+  "output": {
+    "mode": "html",
+    "field": "html"
+  }
+}

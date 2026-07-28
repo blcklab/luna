@@ -1,0 +1,26 @@
+{
+  "description": "Generate moonrise and moonset times for every day in a month at one observer location.",
+  "mode": "hybrid",
+  "editable": true,
+  "output": {
+    "mode": "table",
+    "fields": [
+      {
+        "id": "date",
+        "label": "UTC date"
+      },
+      {
+        "id": "rise",
+        "label": "Moonrise"
+      },
+      {
+        "id": "set",
+        "label": "Moonset"
+      },
+      {
+        "id": "status",
+        "label": "Condition"
+      }
+    ]
+  }
+}

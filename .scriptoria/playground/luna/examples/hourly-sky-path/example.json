@@ -1,0 +1,9 @@
+{
+  "description": "Sample the moon position through one UTC day and visualize its path above and below the horizon.",
+  "mode": "hybrid",
+  "editable": true,
+  "output": {
+    "mode": "html",
+    "field": "html"
+  }
+}

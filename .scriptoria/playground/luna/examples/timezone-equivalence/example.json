@@ -1,0 +1,38 @@
+{
+  "description": "Show that one UTC instant produces identical astronomical values while presentation changes across timezones.",
+  "mode": "hybrid",
+  "editable": true,
+  "output": {
+    "mode": "table",
+    "fields": [
+      {
+        "id": "timezone",
+        "label": "Timezone"
+      },
+      {
+        "id": "local-date",
+        "label": "Local date"
+      },
+      {
+        "id": "local-time",
+        "label": "Local time"
+      },
+      {
+        "id": "altitude",
+        "label": "Altitude"
+      },
+      {
+        "id": "azimuth",
+        "label": "Azimuth"
+      },
+      {
+        "id": "phase",
+        "label": "Phase"
+      },
+      {
+        "id": "illumination",
+        "label": "Illumination %"
+      }
+    ]
+  }
+}

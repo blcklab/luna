@@ -1,0 +1,9 @@
+{
+  "description": "Sample a full lunar month and visualize the waxing and waning illumination curve day by day.",
+  "mode": "hybrid",
+  "editable": true,
+  "output": {
+    "mode": "html",
+    "field": "html"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "description": "Inspect the public alignment flags and compare them with phase angle, illumination, and tide classification.",
+  "mode": "hybrid",
+  "editable": true,
+  "output": {
+    "mode": "cards",
+    "fields": [
+      {
+        "id": "angle",
+        "label": "Alignment angle"
+      },
+      {
+        "id": "new-moon",
+        "label": "New moon flag"
+      },
+      {
+        "id": "full-moon",
+        "label": "Full moon flag"
+      },
+      {
+        "id": "phase",
+        "label": "Named phase"
+      },
+      {
+        "id": "illumination",
+        "label": "Illumination"
+      },
+      {
+        "id": "tide",
+        "label": "Tide estimate"
+      }
+    ]
+  }
+}

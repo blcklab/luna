@@ -1,0 +1,9 @@
+{
+  "description": "Scan daily distance and angular diameter values to find the nearest and farthest samples in a month.",
+  "mode": "hybrid",
+  "editable": true,
+  "output": {
+    "mode": "html",
+    "field": "html"
+  }
+}

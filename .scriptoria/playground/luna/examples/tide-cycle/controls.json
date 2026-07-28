@@ -1,0 +1,19 @@
+{
+  "controls": [
+    {
+      "id": "date",
+      "label": "UTC date",
+      "type": "date",
+      "default": "2026-07-28"
+    },
+    {
+      "id": "days",
+      "label": "Number of days",
+      "type": "number",
+      "default": 30,
+      "min": 8,
+      "max": 45,
+      "step": 1
+    }
+  ]
+}

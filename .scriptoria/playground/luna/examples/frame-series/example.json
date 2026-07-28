@@ -1,0 +1,38 @@
+{
+  "description": "Generate repeated moon states at a fixed interval for animation loops, cached ephemerides, and scene interpolation.",
+  "mode": "hybrid",
+  "editable": true,
+  "output": {
+    "mode": "table",
+    "fields": [
+      {
+        "id": "frame",
+        "label": "Frame"
+      },
+      {
+        "id": "utc",
+        "label": "UTC instant"
+      },
+      {
+        "id": "altitude",
+        "label": "Altitude"
+      },
+      {
+        "id": "azimuth",
+        "label": "Azimuth"
+      },
+      {
+        "id": "illumination",
+        "label": "Illumination %"
+      },
+      {
+        "id": "visible",
+        "label": "Visible"
+      },
+      {
+        "id": "phase",
+        "label": "Phase"
+      }
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "description": "Relate the Earth\u2013moon distance to the apparent angular diameter used by sky and camera simulations.",
+  "mode": "hybrid",
+  "editable": true,
+  "output": {
+    "mode": "html",
+    "field": "html"
+  }
+}

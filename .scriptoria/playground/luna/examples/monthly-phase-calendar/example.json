@@ -1,0 +1,34 @@
+{
+  "description": "Generate daily phase, age, illumination, and alignment values for an entire UTC calendar month.",
+  "mode": "hybrid",
+  "editable": true,
+  "output": {
+    "mode": "table",
+    "fields": [
+      {
+        "id": "date",
+        "label": "UTC date"
+      },
+      {
+        "id": "moon",
+        "label": "Moon"
+      },
+      {
+        "id": "phase",
+        "label": "Phase"
+      },
+      {
+        "id": "age",
+        "label": "Age (days)"
+      },
+      {
+        "id": "illumination",
+        "label": "Illumination"
+      },
+      {
+        "id": "angle",
+        "label": "Alignment"
+      }
+    ]
+  }
+}

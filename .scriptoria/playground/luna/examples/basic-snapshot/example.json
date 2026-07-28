@@ -1,0 +1,42 @@
+{
+  "description": "Evaluate the complete getMoon() result and inspect the most useful values as concise cards.",
+  "mode": "hybrid",
+  "editable": true,
+  "output": {
+    "mode": "cards",
+    "fields": [
+      {
+        "id": "phase",
+        "label": "Phase"
+      },
+      {
+        "id": "illumination",
+        "label": "Illumination"
+      },
+      {
+        "id": "altitude",
+        "label": "Altitude"
+      },
+      {
+        "id": "azimuth",
+        "label": "Azimuth"
+      },
+      {
+        "id": "visible",
+        "label": "Visible"
+      },
+      {
+        "id": "rise",
+        "label": "Moonrise"
+      },
+      {
+        "id": "set",
+        "label": "Moonset"
+      },
+      {
+        "id": "tide",
+        "label": "Tide estimate"
+      }
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "controls": [
+    {
+      "id": "date",
+      "label": "UTC date",
+      "type": "date",
+      "default": "2026-07-28"
+    },
+    {
+      "id": "hour",
+      "label": "UTC hour",
+      "type": "number",
+      "default": 15,
+      "min": 0,
+      "max": 23,
+      "step": 1
+    }
+  ]
+}

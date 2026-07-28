@@ -1,0 +1,174 @@
+{
+  "$schema": "https://scriptoria.dev/schemas/v0.16/playground.schema.json",
+  "title": "Luna Playground",
+  "description": "Interactive lunar phase, moonrise, moonset, position, direction, distance, tide, and simulation examples for Luna.",
+  "defaultPlugin": "luna",
+  "plugins": [
+    {
+      "id": "luna",
+      "label": "Luna",
+      "description": "Client-side lunar calculations for moon phases, sky position, direction vectors, rise/set times, alignment, and qualitative tide estimates.",
+      "adapter": "module",
+      "asset": {
+        "provider": "jsdelivr-npm",
+        "package": "@blcklab/luna",
+        "version": "0.1.12",
+        "path": "dist/index.js"
+      },
+      "examplesRoot": ".scriptoria/playground/luna/examples",
+      "defaultExample": "lunar-dashboard",
+      "examples": [
+        {
+          "id": "lunar-dashboard",
+          "label": "Lunar Dashboard",
+          "group": "Getting Started",
+          "order": 10
+        },
+        {
+          "id": "basic-snapshot",
+          "label": "Basic Lunar Snapshot",
+          "group": "Getting Started",
+          "order": 20
+        },
+        {
+          "id": "bound-calculator",
+          "label": "Bound Calculator API",
+          "group": "Getting Started",
+          "order": 30
+        },
+        {
+          "id": "phase-wheel",
+          "label": "Eight-Phase Wheel",
+          "group": "Phase & Illumination",
+          "order": 40
+        },
+        {
+          "id": "illumination-curve",
+          "label": "Illumination Curve",
+          "group": "Phase & Illumination",
+          "order": 50
+        },
+        {
+          "id": "monthly-phase-calendar",
+          "label": "Monthly Phase Calendar",
+          "group": "Phase & Illumination",
+          "order": 60
+        },
+        {
+          "id": "phase-markers",
+          "label": "Approximate Phase Markers",
+          "group": "Phase & Illumination",
+          "order": 70
+        },
+        {
+          "id": "lunation-progress",
+          "label": "Lunation Progress",
+          "group": "Phase & Illumination",
+          "order": 80
+        },
+        {
+          "id": "moon-compass",
+          "label": "Moon Position Compass",
+          "group": "Position & Direction",
+          "order": 90
+        },
+        {
+          "id": "hourly-sky-path",
+          "label": "Hourly Moon Path",
+          "group": "Position & Direction",
+          "order": 100
+        },
+        {
+          "id": "visibility-window",
+          "label": "Visibility Window",
+          "group": "Position & Direction",
+          "order": 110
+        },
+        {
+          "id": "world-comparison",
+          "label": "World Position Comparison",
+          "group": "Position & Direction",
+          "order": 120
+        },
+        {
+          "id": "direction-vector",
+          "label": "3D Direction Vector",
+          "group": "Position & Direction",
+          "order": 130
+        },
+        {
+          "id": "bright-limb",
+          "label": "Bright Limb Orientation",
+          "group": "Position & Direction",
+          "order": 140
+        },
+        {
+          "id": "rise-set-timeline",
+          "label": "Moonrise & Moonset Timeline",
+          "group": "Rise, Set & Polar",
+          "order": 150
+        },
+        {
+          "id": "monthly-rise-set",
+          "label": "Monthly Rise & Set Calendar",
+          "group": "Rise, Set & Polar",
+          "order": 160
+        },
+        {
+          "id": "polar-conditions",
+          "label": "Polar Moon Conditions",
+          "group": "Rise, Set & Polar",
+          "order": 170
+        },
+        {
+          "id": "distance-size",
+          "label": "Distance & Angular Size",
+          "group": "Distance, Alignment & Tides",
+          "order": 180
+        },
+        {
+          "id": "monthly-distance",
+          "label": "Monthly Distance Cycle",
+          "group": "Distance, Alignment & Tides",
+          "order": 190
+        },
+        {
+          "id": "tide-cycle",
+          "label": "Tide Strength Cycle",
+          "group": "Distance, Alignment & Tides",
+          "order": 200
+        },
+        {
+          "id": "alignment-diagnostics",
+          "label": "Moon\u2013Sun Alignment",
+          "group": "Distance, Alignment & Tides",
+          "order": 210
+        },
+        {
+          "id": "virtual-moon-state",
+          "label": "Virtual Moon State",
+          "group": "Simulation & Reliability",
+          "order": 220
+        },
+        {
+          "id": "frame-series",
+          "label": "Frame Update Series",
+          "group": "Simulation & Reliability",
+          "order": 230
+        },
+        {
+          "id": "timezone-equivalence",
+          "label": "Timezone Equivalence",
+          "group": "Simulation & Reliability",
+          "order": 240
+        },
+        {
+          "id": "deterministic-results",
+          "label": "Deterministic Results",
+          "group": "Simulation & Reliability",
+          "order": 250
+        }
+      ]
+    }
+  ]
+}

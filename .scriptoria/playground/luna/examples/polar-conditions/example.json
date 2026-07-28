@@ -1,0 +1,30 @@
+{
+  "description": "Scan high-latitude days for normal crossings, always-up conditions, and never-up conditions.",
+  "mode": "hybrid",
+  "editable": true,
+  "output": {
+    "mode": "table",
+    "fields": [
+      {
+        "id": "date",
+        "label": "UTC date"
+      },
+      {
+        "id": "condition",
+        "label": "Horizon condition"
+      },
+      {
+        "id": "rise-utc",
+        "label": "Rise UTC"
+      },
+      {
+        "id": "set-utc",
+        "label": "Set UTC"
+      },
+      {
+        "id": "noon-altitude",
+        "label": "12:00 UTC altitude"
+      }
+    ]
+  }
+}

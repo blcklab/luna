@@ -1,0 +1,9 @@
+{
+  "description": "Visualize Luna\u2019s qualitative spring, neap, and normal tide estimate across a lunar month.",
+  "mode": "hybrid",
+  "editable": true,
+  "output": {
+    "mode": "html",
+    "field": "html"
+  }
+}

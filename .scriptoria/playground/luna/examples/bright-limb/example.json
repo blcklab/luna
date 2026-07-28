@@ -1,0 +1,9 @@
+{
+  "description": "Explore the illuminated limb angle and relate it to phase, sky position, and renderer orientation.",
+  "mode": "hybrid",
+  "editable": true,
+  "output": {
+    "mode": "html",
+    "field": "html"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "description": "Build one complete lunation from the selected date and visualize all eight named moon phases.",
+  "mode": "hybrid",
+  "editable": true,
+  "output": {
+    "mode": "html",
+    "field": "html"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "description": "Run the same calculation repeatedly and compare normalized outputs for caching, testing, and reproducible simulations.",
+  "mode": "hybrid",
+  "editable": true,
+  "output": {
+    "mode": "json"
+  }
+}
